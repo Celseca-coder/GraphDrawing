@@ -12,7 +12,7 @@ from src.graph_config import GraphConfig
 from src.graph_palette import GraphPalette
 
 # Import configuration
-from plot_config import *
+from test_files.plot_config import *
 
 class ConfigPlotter:
     """Configuration-based plotter"""
