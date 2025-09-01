@@ -52,7 +52,7 @@ class CustomPlotter:
             "okabe_ito": GraphPalette.OKABE_ITO.value,
             "vibrant_rainbow": GraphPalette.VIBRANT_RAINBOW.value,
             "cool_blues": GraphPalette.COOL_BLUES.value,
-            "warm_oranges": GraphPalette.WARM_ORANGES.value
+            "warm_oranges": GraphPalette.WARM_ORANGES.value  # Updated with new colors
         }
         
         colors = palette_mapping.get(palette, GraphPalette.VIBRANT_RAINBOW.value)

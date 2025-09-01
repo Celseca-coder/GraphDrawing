@@ -272,7 +272,7 @@ class GraphDrawer:
         y_name: Optional[str] = None,
         copy: bool = True,
         need_scale: bool = False,
-        cmap: str = "YlOrRd",
+        cmap: str = "custom",  # 默认使用自定义颜色映射
         annot: bool = True,
         fmt: str = ".2f",
         cbar: bool = True,
