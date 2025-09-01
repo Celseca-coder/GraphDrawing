@@ -8,12 +8,12 @@ class GraphPalette(Enum):
     """颜色调色板名称枚举类"""
     
     TIMELESS_PROFESSIONAL = [
-        "#3B75AF",
-        "#E68A4C",
-        "#4A4A4A",
-        "#969696",
-        "#DCDCDC",
-        "#5A9C78",
+        "#403990",
+        "#80A6E2",
+        "#FBDD85",
+        "#F46F43",
+        "#CF3D3E",
+        "#BFB1D0",
     ]
     SOFT_EARTH = [
         "#8F9A82",
@@ -24,12 +24,12 @@ class GraphPalette(Enum):
         "#A1B4B6",
     ]
     MODERN_CLARITY = [
-        "#5DA6B3",
-        "#8B81BF",
-        "#FAD977",
-        "#3A5E8C",
-        "#A9CDE0",
-        "#8C8C8C",
+        "#DB3124",
+        "#FC8C5A",
+        "#FFDF92",
+        "#E6F1F3",
+        "#90BEE0",
+        "#4B74B2",
     ]
     RETRO_LITARATURE = [
         "#A74D4F",
@@ -70,14 +70,12 @@ class GraphPalette(Enum):
         "#ff9896",
     ]
     WARM_ORANGES = [
-        "#ff7f0e",
-        "#ffbb78",
-        "#2ca02c",
-        "#98df8a",
-        "#d62728",
-        "#ff9896",
-        "#9467bd",
-        "#c5b0d5",
+        "#CB997E",
+        "#DDBEA9",
+        "#FDE8D5",
+        "#B8B7A3",
+        "#A5A58D",
+        "#6B705C",
     ]
 
 def get_palette_name_ch(palette: GraphPalette) -> str:

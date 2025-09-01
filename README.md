@@ -1,6 +1,11 @@
 # GraphDrawer: 专业图表绘制工具
 
 一个功能强大的Python图表绘制工具，支持多种图表类型和丰富的自定义选项。
+## 使用方式
+
+### 基本使用
+1. 运行custom_plot_script.py
+2. 根据提示操作
 
 ## 功能特性
 
@@ -33,10 +38,8 @@
 - 散点图大小和透明度
 - 热力图颜色映射
 
-## 使用方式
 
-### 基本使用
-
+## 代码结构
 #### 从DataFrame绘制图表
 ```python
 from src.graph_drawer import GraphDrawer

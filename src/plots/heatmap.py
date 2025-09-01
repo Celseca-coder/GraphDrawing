@@ -6,11 +6,25 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+from matplotlib.colors import LinearSegmentedColormap
 
 from src.graph_config import GraphConfig
 from src.utils.plot_utils import prepare_data, save_plot
 
 logger = logging.getLogger(__name__)
+
+
+def create_custom_colormap(colors: list, name: str = "custom") -> LinearSegmentedColormap:
+    """基于自定义颜色列表创建连续颜色映射
+    
+    Args:
+        colors: 颜色列表
+        name: 颜色映射名称
+        
+    Returns:
+        自定义颜色映射对象
+    """
+    return LinearSegmentedColormap.from_list(name, colors)
 
 
 def plot_heatmap(
@@ -50,12 +64,19 @@ def plot_heatmap(
     
     plt.figure(figsize=graph_args.figsize, dpi=graph_args.dpi)
     
+    # 如果使用自定义颜色映射，创建基于配置颜色的颜色映射
+    if cmap == "custom" and hasattr(graph_args, 'colors') and graph_args.colors:
+        custom_cmap = create_custom_colormap(graph_args.colors, "custom_palette")
+        cmap_to_use = custom_cmap
+    else:
+        cmap_to_use = cmap
+    
     # 绘制热力图
     sns.heatmap(
         plot_df,
         annot=annot,
         fmt=fmt,
-        cmap=cmap,
+        cmap=cmap_to_use,
         cbar=cbar,
         linewidths=0.5,
         linecolor='white',
